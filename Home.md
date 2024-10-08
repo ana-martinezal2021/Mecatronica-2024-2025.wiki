@@ -1,6 +1,6 @@
 # MECATRÓNICA 2024-25
 
-### 16-18 Sep 2024
+### 16-23 Sep 2024
 Los primeros días de prácticas hemos realizado ejercicios para aprender el uso de Inkscape a partir de unos tutoriales básicos donde se relizan algunos diseños como los siguientes:
 
 
@@ -13,3 +13,31 @@ Los primeros días de prácticas hemos realizado ejercicios para aprender el uso
 Y un diseño personal:
 
 ![Screenshot from 2024-09-22 20-10-27](https://github.com/user-attachments/assets/f2bd9d14-b897-43ad-855d-7710a987f161)
+
+Durante las lecciones de Inkscape hemos aprendido técnicas de diseño como la geometría onstructiva donde se emplean operaciones booleanas y el calcado vectorial de imágenes.
+
+### 30 Sep 2024
+Tuvimos una introducción básica al mundo de FreeCAD donde vimos las herramientas más simples de geometría geométrica para poder realizar alguno de los retos como los que se ven a continuación:
+
+![Screenshot from 2024-10-08 16-31-31](https://github.com/user-attachments/assets/b41fdc5e-1ccf-49d6-a099-bc6927581195)
+
+### 2 Oct 2024
+Este día vimos operaciones fundamentales con croquis y restricciones de diseño donde hicimos figuras como las siguientes:
+
+![Screenshot from 2024-10-08 16-36-16](https://github.com/user-attachments/assets/c0282466-0187-4117-803a-543306b866bc)
+![Screenshot from 2024-10-08 16-36-34](https://github.com/user-attachments/assets/a39eab5d-84e8-4d1b-be53-4e872bce24b7)
+![Screenshot from 2024-10-08 16-37-42](https://github.com/user-attachments/assets/7d9ca8b5-98dc-4532-a5be-51f223fa51b7)
+
+### 7 Oct 2024
+Aprendimos a hacer diseño 2D en freeCAD haciendo uso de planos con sus acotaciones y escalado entre otras cosas. A continuación dejo los ejemplos:
+
+![Screenshot from 2024-10-08 16-40-18](https://github.com/user-attachments/assets/86f674cc-4759-4eb0-985f-9b3d4f1d324b)
+![Screenshot from 2024-10-08 16-40-27](https://github.com/user-attachments/assets/8f27018b-d9ad-496e-91ee-61bddef7de10)
+
+También pudimos ver como crear objetos usando Body con el Part Design y como hacer un patrón polar simétrico para replicar objetos:
+
+![Screenshot from 2024-10-08 16-40-55](https://github.com/user-attachments/assets/c5d31d2b-d259-4c05-9f78-a08dcf284ca9)
+
+
+
+
