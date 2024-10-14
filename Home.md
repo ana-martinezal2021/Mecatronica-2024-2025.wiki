@@ -38,6 +38,13 @@ También pudimos ver como crear objetos usando Body con el Part Design y como ha
 
 ![Screenshot from 2024-10-08 16-40-55](https://github.com/user-attachments/assets/c5d31d2b-d259-4c05-9f78-a08dcf284ca9)
 
+### 9 Oct 2024
+En esta clase vimos la creación de ensamblajes en FreeCAD con movimiento de ejes y vistas explosionadas:
+
+![Screenshot from 2024-10-14 13-15-50](https://github.com/user-attachments/assets/28c9b52b-2415-443d-b53c-1afbbb302098)
+![Screenshot from 2024-10-14 13-16-07](https://github.com/user-attachments/assets/e951f86b-0ed9-4a33-8863-b22f50212245)
+
+
 
 
 
