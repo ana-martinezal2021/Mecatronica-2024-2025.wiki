@@ -45,6 +45,15 @@ En esta clase vimos la creación de ensamblajes en FreeCAD con movimiento de eje
 ![Screenshot from 2024-10-14 13-16-07](https://github.com/user-attachments/assets/e951f86b-0ed9-4a33-8863-b22f50212245)
 
 
+## Diseño de estructuras mecánicas
+
+Realizamos la creación de garras mecánicas, siendo una de ellas una garra basada en el agarre en pinza de nuestra mano con el pulgar y el índice. El resultado fue el siguiente:
+
+
+![Screenshot from 2024-11-09 19-41-21](https://github.com/user-attachments/assets/1b4ee297-0c06-46b1-b57c-f6a7c23796d8)
+![Screenshot from 2024-11-09 19-41-52](https://github.com/user-attachments/assets/0bcd749b-ba8b-4799-81d6-27d310b78464)
+![Screenshot from 2024-11-09 19-42-16](https://github.com/user-attachments/assets/ea6cfb0a-1961-4eeb-897a-f4ae973aaab0)
+
 
 
 
