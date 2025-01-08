@@ -57,5 +57,7 @@ Realizamos la creación de garras mecánicas, siendo una de ellas una garra basa
 
 ## Diseño de PCBs
 
+Aprendimos a diseñar una pequeña placa de circuito impreso con dos LEDs usando el programa de Kicad. El resultado fue el siguiente:
+
 
 
