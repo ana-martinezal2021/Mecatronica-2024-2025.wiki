@@ -72,3 +72,6 @@ Aprendimos a diseñar una pequeña placa de circuito impreso con dos LEDs usando
 ![Screenshot from 2025-01-08 12-30-36](https://github.com/user-attachments/assets/e8e6d3bd-414e-4bc9-9b0f-9ac52b9054dc)
 
 
+## Diseño de circuitos digitales
+
+Para este apartado lo realicé con mis compañero en otro ordenador. Vimos la placa Alhambra II, con FPGA, haciendo uso de la herramienta libre Icestudio. Algunas cosas que hicimos fue encender los led de la placa, programar el botón, aprender a mandar pulsos y a controlar motores, etc.
