@@ -60,4 +60,15 @@ Realizamos la creación de garras mecánicas, siendo una de ellas una garra basa
 Aprendimos a diseñar una pequeña placa de circuito impreso con dos LEDs usando el programa de Kicad. El resultado fue el siguiente:
 
 
+![Screenshot from 2025-01-08 12-26-39](https://github.com/user-attachments/assets/48a572e4-fa74-4267-b5c9-ae467e9e7d02)
+
+
+![Screenshot from 2025-01-08 12-26-05](https://github.com/user-attachments/assets/e80f4ac7-50a5-4657-b5a7-2438939dbbfe)
+
+
+![Screenshot from 2025-01-08 12-30-26](https://github.com/user-attachments/assets/fc42dcf9-6874-40d8-b98f-ec53367615ac)
+
+
+![Screenshot from 2025-01-08 12-30-36](https://github.com/user-attachments/assets/e8e6d3bd-414e-4bc9-9b0f-9ac52b9054dc)
+
 
