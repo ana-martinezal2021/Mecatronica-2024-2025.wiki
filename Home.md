@@ -55,5 +55,7 @@ Realizamos la creación de garras mecánicas, siendo una de ellas una garra basa
 ![Screenshot from 2024-11-09 19-42-16](https://github.com/user-attachments/assets/ea6cfb0a-1961-4eeb-897a-f4ae973aaab0)
 
 
+## Diseño de PCBs
+
 
 
